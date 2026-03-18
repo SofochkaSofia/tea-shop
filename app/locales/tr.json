@@ -1,0 +1,31 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Şirket Hakkında",
+    "blog": "Blog",
+    "contact": "İletişim"
+  },
+  "seo": {
+    "home": {
+      "title": "Ana Sayfa | Şirket",
+      "description": "Ana sayfa için SEO açıklaması"
+    }
+  },
+  "blog": {
+    "title": "Çay Blogu",
+    "noPosts": "Makaleler henüz yayınlanmadı. Daha sonra tekrar kontrol edin!",
+    "published": "Yayınlandı",
+    "readMore": "Devamını Okuyun"
+  },
+  "footer": {
+    "description": "2010 yılından beri işletmeler için kaliteli çözümler sunuyoruz.",
+    "links": "Gezinme",
+    "contact": "İletişim",
+    "social": "Sosyal Medya",
+    "rights": "Tüm hakları saklıdır."
+  },
+  "site": {
+    "name": "Şirket",
+    "description": "Bloglu kurumsal web sitesi"
+  }
+}

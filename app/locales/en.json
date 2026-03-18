@@ -1,0 +1,31 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "seo": {
+    "home": {
+      "title": "Home | Company",
+      "description": "Description of the home page for SEO"
+    }
+  },
+  "blog": {
+    "title": "Tea Blog",
+    "noPosts": "Articles are not published yet. Check back later!",
+    "published": "Published",
+    "readMore": "Read More"
+  },
+  "footer": {
+    "description": "We've been creating quality business solutions since 2010.",
+    "links": "Navigation",
+    "contact": "Contact",
+    "social": "Social Media",
+    "rights": "All rights reserved."
+  },
+  "site": {
+    "name": "Company",
+    "description": "Corporate website with blog"
+  }
+}

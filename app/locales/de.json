@@ -1,0 +1,31 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "about": "Über uns",
+    "blog": "Blog",
+    "contact": "Kontakt"
+  },
+  "seo": {
+    "home": {
+      "title": "Startseite | Unternehmen",
+      "description": "Beschreibung der Startseite für SEO"
+    }
+  },
+  "blog": {
+    "title": "Teeblog",
+    "noPosts": "Artikel sind noch nicht veröffentlicht. Schauen Sie später vorbei!",
+    "published": "Veröffentlicht",
+    "readMore": "Weiterlesen"
+  },
+  "footer": {
+    "description": "Wir entwickeln seit 2010 qualitative Lösungen für Unternehmen.",
+    "links": "Navigation",
+    "contact": "Kontakt",
+    "social": "Soziale Medien",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "site": {
+    "name": "Unternehmen",
+    "description": "Corporate Website mit Blog"
+  }
+}
